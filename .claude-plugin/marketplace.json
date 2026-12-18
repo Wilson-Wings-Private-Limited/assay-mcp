@@ -1,0 +1,11 @@
+{
+  "name": "assay",
+  "owner": { "name": "Assay", "url": "https://runassay.in" },
+  "plugins": [
+    {
+      "name": "assay",
+      "source": "./plugins/assay",
+      "description": "Read the bugs Assay found in your app, fix them on the staging branch, answer test data requests, and tell Assay when a fix is in."
+    }
+  ]
+}

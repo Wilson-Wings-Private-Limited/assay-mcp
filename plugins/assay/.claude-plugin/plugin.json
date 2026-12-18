@@ -1,0 +1,19 @@
+{
+  "name": "assay",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to Assay: read the bugs Assay found in your app, fix them on the staging branch, answer test data requests, and tell Assay when a fix is in.",
+  "author": {
+    "name": "Assay",
+    "url": "https://runassay.in"
+  },
+  "homepage": "https://runassay.in/docs/mcp",
+  "repository": "https://github.com/Wilson-Wings-Private-Limited/assay-mcp",
+  "license": "MIT",
+  "keywords": [
+    "qa",
+    "testing",
+    "staging",
+    "bugs",
+    "mcp"
+  ]
+}
