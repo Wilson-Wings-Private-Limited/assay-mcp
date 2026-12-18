@@ -2,16 +2,24 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "in.runassay/assay",
   "title": "Assay",
-  "description": "QA agent for AI-built apps: read the bugs Assay found on staging, reply when they are fixed, and answer its test data requests.",
+  "description": "QA agent for AI-built apps: read the bugs Assay found on staging and tell it when they are fixed.",
   "version": "1.0.0",
   "websiteUrl": "https://runassay.in/docs/mcp",
-  "repository": { "url": "https://github.com/Wilson-Wings-Private-Limited/assay-mcp", "source": "github" },
+  "repository": {
+    "url": "https://github.com/Wilson-Wings-Private-Limited/assay-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://runassay.in/mcp/me",
       "headers": [
-        { "name": "Authorization", "description": "Bearer followed by your Assay token (Settings, Coding agent, Generate MCP link in your Assay workspace)", "isRequired": true, "isSecret": true }
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by your Assay token (Settings, Coding agent, Generate MCP link in your Assay workspace)",
+          "isRequired": true,
+          "isSecret": true
+        }
       ]
     }
   ]
